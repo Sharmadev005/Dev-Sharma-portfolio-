@@ -243,6 +243,13 @@
             animation: hero-bg-zoom 1.8s ease-out backwards;
         }
 
+        @media (max-width: 768px) {
+            .hero::before {
+                background-attachment: scroll;
+                opacity: 0.6;
+            }
+        }
+
         @keyframes hero-bg-zoom {
             from {
                 transform: scale(1.15);
@@ -1285,15 +1292,21 @@
         /* ==================== RESPONSIVE ====================*/
         @media (max-width: 768px) {
             nav {
-                flex-direction: column;
-                gap: 1.5rem;
-                padding: 1.5rem 5%;
+                flex-direction: row;
+                gap: 0.8rem;
+                padding: 1rem 2rem;
+                width: auto;
             }
 
             .nav-links {
-                flex-direction: column;
-                gap: 1rem;
+                flex-direction: row;
+                gap: 0.8rem;
                 text-align: center;
+            }
+
+            .nav-links a {
+                padding: 0.5rem 1rem;
+                font-size: 0.75rem;
             }
 
             .hero {
